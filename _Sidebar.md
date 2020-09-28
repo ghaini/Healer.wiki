@@ -5,6 +5,7 @@
 **Project**
 * [Create Project](https://github.com/ghaini/Healer/wiki/Create-Project)
 * [List Project](https://github.com/ghaini/Healer/wiki/List-Project)
+* [Up Project](https://github.com/ghaini/Healer/wiki/Up-Project)
 * delete project
 
 **Command**
