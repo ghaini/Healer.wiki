@@ -3,7 +3,7 @@
 * [Installation](https://github.com/ghaini/Healer/wiki/installation)
 
 **Project**
-* create project
+* [Create Project](https://github.com/ghaini/Healer/wiki/Create-Project)
 * list project
 * delete project
 
