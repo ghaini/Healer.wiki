@@ -10,6 +10,6 @@
 * Delete Project
 
 **Command**
-* [Command Create](https://github.com/ghaini/Healer/wiki/Add-Command)
+* [Command Create](https://github.com/ghaini/Healer/wiki/Command-Create)
 * Remove Command
 
