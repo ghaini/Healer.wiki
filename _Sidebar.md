@@ -3,10 +3,10 @@
 * [Installation](https://github.com/ghaini/Healer/wiki/installation)
 
 **Project**
-* [Project Create](https://github.com/ghaini/Healer/wiki/Create-Project)
-* [Project List](https://github.com/ghaini/Healer/wiki/List-Project)
-* [Project Up](https://github.com/ghaini/Healer/wiki/Up-Project)
-* [Project Down](https://github.com/ghaini/Healer/wiki/Up-Project)
+* [Project Create](https://github.com/ghaini/Healer/wiki/Project-Create)
+* [Project List](https://github.com/ghaini/Healer/wiki/Project-List)
+* [Project Up](https://github.com/ghaini/Healer/wiki/Project-Up)
+* [Project Down](https://github.com/ghaini/Healer/wiki/Project-Down)
 * Delete Project
 
 **Command**
